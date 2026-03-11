@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <!-- Wayang-inspired ornamental decoration -->
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC107;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Outer decorative frame -->
+  <rect x="10" y="10" width="100" height="100" fill="none" stroke="url(#goldGrad)" stroke-width="2" rx="8"/>
+
+  <!-- Corner ornaments -->
+  <path d="M10 25 Q15 20 25 10 L25 15 Q18 18 15 25 Z" fill="#5D4037"/>
+  <path d="M95 10 Q105 20 110 25 L105 25 Q102 18 95 15 Z" fill="#5D4037"/>
+  <path d="M110 95 Q105 105 95 110 L95 105 Q102 102 105 95 Z" fill="#5D4037"/>
+  <path d="M25 110 Q15 105 10 95 L15 95 Q18 102 25 105 Z" fill="#5D4037"/>
+
+  <!-- Central wayang figure silhouette -->
+  <g transform="translate(60, 60)">
+    <!-- Body -->
+    <ellipse cx="0" cy="10" rx="12" ry="18" fill="none" stroke="#D4AF37" stroke-width="2"/>
+
+    <!-- Head -->
+    <circle cx="0" cy="-15" r="10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+
+    <!-- Headdress -->
+    <path d="M-8 -20 L0 -35 L8 -20" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <circle cx="0" cy="-30" r="3" fill="#D4AF37"/>
+
+    <!-- Arms -->
+    <path d="M-12 5 Q-20 0 -18 -10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M12 5 Q20 0 18 -10" fill="none" stroke="#D4AF37" stroke-width="2"/>
+
+    <!-- Hands -->
+    <circle cx="-18" cy="-10" r="3" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+    <circle cx="18" cy="-10" r="3" fill="none" stroke="#D4AF37" stroke-width="1.5"/>
+
+    <!-- Legs -->
+    <path d="M-5 25 L-8 38" fill="none" stroke="#D4AF37" stroke-width="2"/>
+    <path d="M5 25 L8 38" fill="none" stroke="#D4AF37" stroke-width="2"/>
+  </g>
+
+  <!-- Decorative flourishes -->
+  <path d="M25 60 Q35 55 40 60 Q35 65 25 60" fill="#8D6E63" opacity="0.5"/>
+  <path d="M95 60 Q85 55 80 60 Q85 65 95 60" fill="#8D6E63" opacity="0.5"/>
+  <path d="M60 25 Q55 35 60 40 Q65 35 60 25" fill="#8D6E63" opacity="0.5"/>
+  <path d="M60 95 Q55 85 60 80 Q65 85 60 95" fill="#8D6E63" opacity="0.5"/>
+</svg>
